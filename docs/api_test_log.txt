@@ -1,0 +1,37 @@
+======================================
+Model Deployment API Test
+======================================
+
+1. Testing API health...
+{
+  "endpoint": "/predict",
+  "message": "Model Deployment API is running",
+  "method": "POST"
+}
+
+
+2. Testing prediction endpoint...
+{
+  "class": "setosa",
+  "prediction": 0,
+  "probabilities": {
+    "setosa": 1.0,
+    "versicolor": 0.0,
+    "virginica": 0.0
+  }
+}
+
+
+3. Testing invalid request...
+{
+  "error": "Missing required features",
+  "missing": [
+    "petal_length",
+    "petal_width"
+  ]
+}
+
+
+======================================
+API testing completed
+======================================
